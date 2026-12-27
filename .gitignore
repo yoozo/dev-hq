@@ -1,0 +1,16 @@
+# 本机工具、个人设置与工作记录
+.DS_Store
+.env
+.env.*
+/local/
+/.private/
+/.mcp.json
+/.codex/
+/CLAUDE.local.md
+/AGENTS.local.md
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/architecture-weekly
+!/.claude/skills/feature-delivery
+!/.claude/skills/project-brief
